@@ -1,0 +1,17 @@
+﻿# Environment & secrets
+.env
+smarttrip_agent/.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.class
+
+# ADK / IDE local files
+.vscode/
+.adk/
+.DS_Store
