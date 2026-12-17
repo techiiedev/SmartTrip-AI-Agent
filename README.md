@@ -43,9 +43,7 @@ START
 
 ### ADK Developer UI Execution Graph
 
-![SmartTrip AI ADK Workflow Graph](docs/workflow_graph.png)
-
-*(Save your exported ADK Developer UI graph screenshot at `docs/workflow_graph.png` to display it here.)*
+![SmartTrip AI ADK Workflow Graph](smarttrip_agent/docs/workflow_graph.png)
 
 ---
 
@@ -69,7 +67,7 @@ START
 ```text
 AI_AGENTS/
 ├── docs/
-│   └── workflow_graph.png          # Exported graph from ADK Developer UI
+│   └── workflow_graph.png and video overview         # Exported graph from ADK Developer UI
 ├── smarttrip_agent/
 │   ├── __init__.py
 │   ├── .env                        # Gemini API key (keep private / gitignored)
